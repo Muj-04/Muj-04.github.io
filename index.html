@@ -136,7 +136,7 @@ dialog#lb img{display:block;width:100%;height:auto;max-height:84vh;object-fit:co
 
 /* skills */
 .skills{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px}
 .cols h3{font-size:18px;margin-bottom:12px;color:var(--ink)}
 .cols ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .cols li{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:15px}
@@ -272,24 +272,6 @@ footer .wrap{padding:22px max(5vw,16px);display:flex;justify-content:space-betwe
 {
 /* ===== EDIT YOUR CONTENT HERE ===== */
 const CASES = [
-  {id:'cv', kind:{en:'AI product · Live',ar:'منتج ذكاء اصطناعي · يعمل'}, title:'CV Match',
-   host:'cv-match-omega.vercel.app', url:'https://cv-match-omega.vercel.app', code:'https://github.com/Muj-04/CV-Match',
-   shots:[
-     {src:'cv-home',en:'Landing page: one clear promise and one action',ar:'الصفحة الرئيسية: وعد واضح وزر واحد'},
-     {src:'cv-form',en:'Paste the job, upload a PDF CV, pick a mode',ar:'الصق الوظيفة، ارفع السيرة كـ PDF، واختر الوضع'},
-     {src:'cv-result',en:'Tailored result plus keywords still missing from the CV',ar:'النتيجة المكيّفة مع الكلمات المفتاحية الناقصة'},
-     {src:'cv-compare',en:'Before and after, and why it is different',ar:'قبل وبعد، ولماذا هو مختلف'}],
-   tags:['Next.js 16','TypeScript','Claude API','Supabase','PDF.js','Vercel'],
-   en:{pitch:'Tailors a CV to any job description in seconds, without inventing a single skill or job.',
-     m:[['2 modes','Honest and Hero'],['AR + EN','Full RTL support'],['0 sign-up','Free to use']],
-     prob:'AI CV tools tend to “improve” CVs by making things up: upgraded titles, skills you don’t have. That gets candidates caught in interviews.',
-     built:'A Next.js app where you paste a job description and your CV (text or PDF). Claude rewrites and reorders your real experience to match the role, then the app scores the match and lists keywords that are genuinely missing.',
-     hi:'Strict anti-fabrication prompt rules, written and tested over many iterations; client-side PDF parsing that warns about unreadable design-template PDFs; print-ready PDF export.'},
-   ar:{pitch:'يكيّف السيرة الذاتية مع أي وصف وظيفي خلال ثوانٍ، دون اختلاق أي مهارة أو وظيفة.',
-     m:[['وضعان','Honest وHero'],['عربي + إنجليزي','دعم كامل للاتجاه من اليمين'],['بدون تسجيل','مجاني']],
-     prob:'أدوات السيرة الذاتية بالذكاء الاصطناعي غالباً «تحسّن» السيرة باختلاق معلومات: مسميات أعلى ومهارات غير موجودة، وهذا يكشف المتقدم في المقابلة.',
-     built:'تطبيق Next.js تلصق فيه الوصف الوظيفي وسيرتك (نصاً أو PDF). يعيد Claude صياغة خبرتك الحقيقية وترتيبها لتناسب الوظيفة، ثم يحسب التطابق ويعرض الكلمات المفتاحية الناقصة فعلاً.',
-     hi:'قواعد صارمة ضد الاختلاق كُتبت واختُبرت على مراحل كثيرة، وقراءة ملفات PDF داخل المتصفح مع تنبيه للملفات غير المقروءة، وتصدير PDF جاهز للطباعة.'}},
   {id:'ss', kind:{en:'Full-stack product · Live',ar:'منتج متكامل · يعمل'}, title:'StudySync',
    host:'pdf-study-workspace.vercel.app', url:'https://pdf-study-workspace.vercel.app', code:'https://github.com/Muj-04/studysync',
    shots:[
@@ -308,6 +290,24 @@ const CASES = [
      prob:'يتنقل الطلاب بين قارئ PDF وتطبيق ملاحظات وتطبيق بطاقات ومجموعة دردشة، ويفقدون تركيزهم مع كل انتقال.',
      built:'منصة دراسة متكاملة: مساحة مستندات بتبويبات، تعليق ورسم، بطاقات مراجعة متباعدة، ملاحظات صوتية، مساعد ذكي يعمل على الصفحة التي تقرؤها، وغرف دراسة مباشرة مع الأصدقاء.',
      hi:'تسجيل دخول وتزامن لحظي عبر Supabase، اشتراكات Stripe، مراقبة Sentry، حماية Cloudflare Turnstile، استرجاع محلي للعمل غير المحفوظ، ونسخة أندرويد عبر Capacitor.'}},
+  {id:'cv', kind:{en:'AI product · Live',ar:'منتج ذكاء اصطناعي · يعمل'}, title:'CV Match',
+   host:'cv-match-omega.vercel.app', url:'https://cv-match-omega.vercel.app', code:'https://github.com/Muj-04/CV-Match',
+   shots:[
+     {src:'cv-home',en:'Landing page: one clear promise and one action',ar:'الصفحة الرئيسية: وعد واضح وزر واحد'},
+     {src:'cv-form',en:'Paste the job, upload a PDF CV, pick a mode',ar:'الصق الوظيفة، ارفع السيرة كـ PDF، واختر الوضع'},
+     {src:'cv-result',en:'Tailored result plus keywords still missing from the CV',ar:'النتيجة المكيّفة مع الكلمات المفتاحية الناقصة'},
+     {src:'cv-compare',en:'Before and after, and why it is different',ar:'قبل وبعد، ولماذا هو مختلف'}],
+   tags:['Next.js 16','TypeScript','Claude API','Supabase','PDF.js','Vercel'],
+   en:{pitch:'Tailors a CV to any job description in seconds, without inventing a single skill or job.',
+     m:[['2 modes','Honest and Hero'],['AR + EN','Full RTL support'],['0 sign-up','Free to use']],
+     prob:'AI CV tools tend to “improve” CVs by making things up: upgraded titles, skills you don’t have. That gets candidates caught in interviews.',
+     built:'A Next.js app where you paste a job description and your CV (text or PDF). Claude rewrites and reorders your real experience to match the role, then the app scores the match and lists keywords that are genuinely missing.',
+     hi:'Strict anti-fabrication prompt rules, written and tested over many iterations; client-side PDF parsing that warns about unreadable design-template PDFs; print-ready PDF export.'},
+   ar:{pitch:'يكيّف السيرة الذاتية مع أي وصف وظيفي خلال ثوانٍ، دون اختلاق أي مهارة أو وظيفة.',
+     m:[['وضعان','Honest وHero'],['عربي + إنجليزي','دعم كامل للاتجاه من اليمين'],['بدون تسجيل','مجاني']],
+     prob:'أدوات السيرة الذاتية بالذكاء الاصطناعي غالباً «تحسّن» السيرة باختلاق معلومات: مسميات أعلى ومهارات غير موجودة، وهذا يكشف المتقدم في المقابلة.',
+     built:'تطبيق Next.js تلصق فيه الوصف الوظيفي وسيرتك (نصاً أو PDF). يعيد Claude صياغة خبرتك الحقيقية وترتيبها لتناسب الوظيفة، ثم يحسب التطابق ويعرض الكلمات المفتاحية الناقصة فعلاً.',
+     hi:'قواعد صارمة ضد الاختلاق كُتبت واختُبرت على مراحل كثيرة، وقراءة ملفات PDF داخل المتصفح مع تنبيه للملفات غير المقروءة، وتصدير PDF جاهز للطباعة.'}},
   {id:'smm', paper:true, kind:{en:'Research · University of Jordan',ar:'بحث · الجامعة الأردنية'}, title:'SMM-MOGA',
    host:'Graduation research paper', url:'', code:'https://github.com/Muj-04/SMM-MOGA-Genetic-Algorithm',
    shots:[
@@ -363,10 +363,10 @@ const EDU = [
   {en:{t:'AWS Certified Data Engineer',s:'Amazon Web Services'},ar:{t:'AWS Certified Data Engineer',s:'Amazon Web Services'}}
 ];
 const SKILLS = [
-  {en:'Software engineering', ar:'هندسة البرمجيات', items:['Next.js','React','TypeScript','JavaScript','Node.js','FastAPI','REST / GraphQL']},
+  {en:'Software engineering', ar:'هندسة البرمجيات', items:['Next.js','React','TypeScript','FastAPI']},
   {en:'AI & automation', ar:'الذكاء الاصطناعي والأتمتة', items:['AI Agents','LLM APIs','LangChain','Copilot Studio','Power Automate']},
-  {en:'Data & cloud', ar:'البيانات والسحابة', items:['Python','SQL','PostgreSQL','Supabase','Azure VMs','Docker','Vercel']},
-  {en:'Quality & delivery', ar:'الجودة والتسليم', items:['Testing','Code reviews','Debugging','Jira','Git','GitHub Actions','CI checks']}
+  {en:'Data & cloud', ar:'البيانات والسحابة', items:['Python','SQL','Supabase','Docker']},
+  {en:'Quality & delivery', ar:'الجودة والتسليم', items:['Testing & QA','Code reviews','Jira','CI/CD']}
 ];
 const CONTACT = [
   {label:'Email', url:'mailto:mojahedxx123@gmail.com', main:true},
