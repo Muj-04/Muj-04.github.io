@@ -6,16 +6,16 @@
 <title>Mujahed Alabed — Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: confident engineer, calm and precise, a little warmth for the mentor side.
    IDEA: a person first: who he is and what he is doing right now.
    PICTURE: head-and-shoulders portrait on an orange offset block, with a floating "Currently" card.
-   COLOUR and TYPE: graphite ground, warm white ink, signal orange accent, cool blue support; Sora + IBM Plex Sans Arabic.
+   COLOUR and TYPE: deep navy ground, cool white ink, one confident blue accent; Manrope + IBM Plex Sans Arabic.
    LAYOUT: full-bleed bands; hero text beside the portrait, work grid, skills strip, mentoring, contact. */
-:root{color-scheme:dark;--bg:#0c0d10;--panel:#15171c;--line:#262a33;--ink:#ece9e4;--mute:#a3a6ad;--acc:#ff6a3d;--sup:#8fb4ff;
---f:'Sora',system-ui,sans-serif}
-:root[lang=ar]{--f:'IBM Plex Sans Arabic','Sora',system-ui,sans-serif}
+:root{color-scheme:dark;--bg:#0a0e17;--panel:#111725;--line:#1f2736;--ink:#f1f4f9;--mute:#97a1b3;--acc:#3b82f6;--sup:#60a5fa;
+--f:'Manrope',system-ui,sans-serif}
+:root[lang=ar]{--f:'IBM Plex Sans Arabic','Manrope',system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--f);overflow-x:clip}
@@ -27,27 +27,33 @@ h2{font-size:clamp(28px,4vw,42px);margin-bottom:12px}
 .lede{color:var(--mute);max-width:62ch;margin:0 0 32px;font-size:17px}
 
 /* nav */
-nav{position:sticky;top:0;z-index:5;background:rgba(12,13,16,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:5;background:rgba(10,14,23,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
 .logo{font-weight:700;text-decoration:none;font-size:18px;display:flex;align-items:center;gap:10px}
-.logo i{width:30px;height:30px;border-radius:8px;background:var(--acc);display:grid;place-items:center;font-style:normal;color:#111;font-size:14px}
+.logo i{font-style:normal;font-weight:800;font-size:24px;letter-spacing:-.06em;line-height:1;color:var(--ink)}.logo i b{color:var(--acc)}
 .links{display:flex;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
 .links a{text-decoration:none;color:var(--mute);padding:10px 12px;border-radius:8px;font-size:15px}
-.links a:hover,.links a:focus-visible{color:var(--ink);background:var(--panel)}
+.links a{position:relative}.links a:hover,.links a:focus-visible{color:var(--ink);background:var(--panel)}
+.links a.on{color:var(--ink)}.links a.on::after{content:'';position:absolute;inset-inline:12px;bottom:-13px;height:2px;border-radius:2px;background:var(--acc)}
 .lang{border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 15px var(--f);min-height:44px;padding:0 16px;border-radius:10px;cursor:pointer}
 .lang:hover{border-color:var(--acc)}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(40px,7vw,96px)}
-.hi{color:var(--mute);font-weight:600;margin:0 0 14px}
-.hero h1{font-size:clamp(38px,5.4vw,60px);letter-spacing:-.02em}
+.hero{padding-top:clamp(24px,4vw,56px)!important;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(40px,7vw,96px)}
+.hi{color:var(--mute);font-weight:600;margin:0 0 14px;font-size:14px;text-transform:uppercase;letter-spacing:.28em;display:flex;align-items:center;gap:16px}
+.hi::after{content:'';width:80px;height:1px;background:#3a4558}
+:root[lang=ar] .hi{letter-spacing:0;font-size:16px}
+.hero h1{font-size:clamp(40px,5.6vw,66px);letter-spacing:-.025em;font-weight:800}
+.hero h1 .ln{color:var(--acc)}
 :root[lang=ar] .hero h1{letter-spacing:0;line-height:1.25}
-.role{font-size:clamp(18px,2vw,22px);color:var(--sup);margin:14px 0 18px;font-weight:600}
+.role{font-size:clamp(18px,2vw,22px);color:#c9d1de;margin:14px 0 18px;font-weight:500}
 .hero p.intro{color:var(--mute);font-size:17px;max-width:54ch;margin:0 0 28px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--panel)}
-.btn.main{background:var(--acc);border-color:var(--acc);color:#140a06}
+.btn.main{background:var(--acc);border-color:var(--acc);color:#fff;box-shadow:0 10px 24px -10px rgba(59,130,246,.7)}
+.btn.main:hover{background:#2f74ea}
+.btn svg{width:18px;height:18px;flex:none}:root[dir=rtl] .btn .arr{transform:scaleX(-1)}
 .btn:hover{transform:translateY(-1px)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.photo,.ph::before{transition:none}.btn:hover{transform:none}}
 
@@ -55,7 +61,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);fl
 .me{margin:0;position:relative;justify-self:center;width:min(100%,400px);padding-bottom:120px}
 .ph{position:relative;width:78%;margin-inline:auto 0;isolation:isolate}
 .ph::before{content:'';position:absolute;inset:-16px 16px 16px -16px;border:2px solid var(--acc);border-radius:28px;z-index:-1;transition:transform .3s ease}
-.ph::after{content:'';position:absolute;inset:-16px 16px 16px -16px;border-radius:28px;z-index:-2;background:radial-gradient(rgba(255,106,61,.28) 1.2px,transparent 1.4px) 0 0/14px 14px;-webkit-mask:linear-gradient(135deg,#000 0%,transparent 55%);mask:linear-gradient(135deg,#000 0%,transparent 55%)}
+.ph::after{content:'';position:absolute;inset:-16px 16px 16px -16px;border-radius:28px;z-index:-2;background:radial-gradient(rgba(96,165,250,.3) 1.2px,transparent 1.4px) 0 0/14px 14px;-webkit-mask:linear-gradient(135deg,#000 0%,transparent 55%);mask:linear-gradient(135deg,#000 0%,transparent 55%)}
 :root[dir=rtl] .ph::before,:root[dir=rtl] .ph::after{inset:-16px -16px 16px 16px}
 :root[dir=rtl] .ph::after{-webkit-mask:linear-gradient(225deg,#000 0%,transparent 55%);mask:linear-gradient(225deg,#000 0%,transparent 55%)}
 .photo{transition:transform .3s ease}
@@ -63,11 +69,12 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);fl
 :root[dir=rtl] .ph:hover .photo{transform:translate(-4px,4px)}:root[dir=rtl] .ph:hover::before{transform:translate(4px,-4px)}
 .photo{border-radius:28px;overflow:hidden;aspect-ratio:1;background:#d9d6d0;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);border:1px solid var(--line)}
 .photo img{display:block;width:100%;height:100%;object-fit:cover}
-.nowcard{position:absolute;inset-inline:0 -10px;bottom:0;background:rgba(21,23,28,.94);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:0 20px 40px -18px rgba(0,0,0,.8)}
+.nowcard{position:absolute;inset-inline:0 -10px;bottom:0;background:rgba(21,23,28,.94);backdrop-filter:blur(8px);border:1px solid var(--line);border-inline-start:3px solid var(--acc);border-radius:18px;padding:16px 18px;box-shadow:0 20px 40px -18px rgba(0,0,0,.8)}
 .avail{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#86efac;margin-bottom:8px}
 .avail::before{content:'';width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.18)}
 .nowcard dl{margin:0;display:grid;gap:6px}
-.nowcard dl div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;font-size:14.5px}
+.nowcard dl div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px;font-size:14.5px}
+.nowcard dt{display:flex;align-items:center;gap:8px}.nowcard dt svg{width:15px;height:15px;flex:none;color:var(--mute)}
 .nowcard dt{color:var(--mute)}.nowcard dd{margin:0;font-weight:600}
 .nowcard a{color:var(--sup);text-decoration:none}.nowcard a:hover{text-decoration:underline}
 @media(max-width:900px){.me{width:min(100%,380px)}.hero>div:first-child{order:2}.me{order:1}}
@@ -75,10 +82,14 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);fl
 
 /* stats strip */
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.facts div{padding:22px max(2vw,14px);border-inline-end:1px solid var(--line)}
+.facts b{line-height:1.3}
+.facts div{padding:22px clamp(12px,1.6vw,22px);border-inline-end:1px solid var(--line);display:flex;align-items:center;gap:12px}
+.facts svg{width:30px;height:30px;flex:none;color:var(--sup)}
+@media(max-width:600px){.facts div{flex-direction:column;align-items:flex-start;gap:8px}}
+.facts p{margin:0}
 .facts div:last-child{border-inline-end:0}
-.facts b{display:block;font-size:19px}
-.facts span{color:var(--mute);font-size:14px}
+.facts b{display:block;font-size:18px}
+.facts span{color:var(--mute);font-size:13.5px}
 
 /* work: case studies */
 .case{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(28px,4vw,48px) 0;border-top:1px solid var(--line)}
@@ -182,7 +193,7 @@ footer .wrap{padding:22px max(5vw,16px);display:flex;justify-content:space-betwe
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="logo" href="#top"><i>MA</i><span data-t="name">Mujahed Alabed</span></a>
+  <a class="logo" href="#top"><i aria-hidden="true">M<b>A</b></i><span data-t="name">Mujahed Alabed</span></a>
   <div class="links">
     <a href="#work" data-t="navWork">Work</a>
     <a href="#experience" data-t="navExp">Experience</a>
@@ -196,12 +207,12 @@ footer .wrap{padding:22px max(5vw,16px);display:flex;justify-content:space-betwe
 <header id="top" class="band"><div class="wrap hero">
   <div>
     <p class="hi" data-t="hi">Hi, I'm</p>
-    <h1 data-t="name">Mujahed Alabed</h1>
+    <h1><span data-t="first">Mujahed</span> <span class="ln" data-t="last">Alabed</span></h1>
     <p class="role" data-t="role">Software & AI Solutions Engineer · Full-Stack · QA</p>
     <p class="intro" data-t="intro">I build AI-powered web apps and agents — Next.js and React on the front, FastAPI, Supabase and LLM APIs behind them — and I test them properly before they ship. Two-plus years of freelance full-stack work, AI and QA work at Augentis AI, and I train teams on agentic AI and Copilot Studio.</p>
     <div class="cta">
-      <a class="btn main" href="#work" data-t="ctaWork">See my work</a>
-      <a class="btn" href="#contact" data-t="ctaContact">Get in touch</a>
+      <a class="btn main" href="#work"><span data-t="ctaWork">See my work</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-t="ctaContact">Get in touch</span></a>
     </div>
   </div>
   <figure class="me">
@@ -209,19 +220,19 @@ footer .wrap{padding:22px max(5vw,16px);display:flex;justify-content:space-betwe
     <div class="nowcard">
       <span class="avail" data-t="avail">Open to new opportunities</span>
       <dl>
-        <div><dt data-t="nowRoleL">Currently</dt><dd data-t="nowRole">AI Solutions Engineer &amp; Agentic AI Trainer</dd></div>
-        <div><dt data-t="nowProjL">Latest build</dt><dd><a href="#work" data-t="nowProj">StudySync: AI study workspace</a></dd></div>
-        <div><dt data-t="nowBaseL">Based in</dt><dd data-t="city">Amman, Jordan</dd></div>
+        <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><span data-t="nowRoleL">Currently</span></dt><dd data-t="nowRole">AI Solutions Engineer &amp; Agentic AI Trainer</dd></div>
+        <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4"/></svg><span data-t="nowProjL">Latest build</span></dt><dd><a href="#work" data-t="nowProj">StudySync: AI study workspace</a></dd></div>
+        <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-t="nowBaseL">Based in</span></dt><dd data-t="city">Amman, Jordan</dd></div>
       </dl>
     </div>
   </figure>
 </div></header>
 
 <section class="facts wrap" aria-label="Highlights">
-  <div><b data-t="f1a">2+ years freelance</b><span data-t="f1b">Full-stack platforms shipped for clients</span></div>
-  <div><b data-t="f2a">Augentis AI</b><span data-t="f2b">AI solutions, QA and agent training</span></div>
-  <div><b data-t="f3a">AWS certified ×2</b><span data-t="f3b">Cloud Practitioner · Data Engineer</span></div>
-  <div><b data-t="f4a">B.Sc. Data Science</b><span data-t="f4b">University of Jordan · July 2026</span></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg><p><b data-t="f1a">2+ years</b><span data-t="f1b">Full-stack experience</span></p></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4a3 3 0 0 0-3 3v.2A3 3 0 0 0 4 10a3 3 0 0 0 1 2.2A3 3 0 0 0 6 17a3 3 0 0 0 3 3V4zM15 4a3 3 0 0 1 3 3v.2A3 3 0 0 1 20 10a3 3 0 0 1-1 2.2A3 3 0 0 1 18 17a3 3 0 0 1-3 3V4z"/><path d="M9 4h6M9 20h6"/></svg><p><b data-t="f2a">Augentis AI</b><span data-t="f2b">AI solutions &amp; training</span></p></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6 9.5 4.25 4.25 0 0 0 7 18z"/></svg><p><b data-t="f3a">AWS Certified ×2</b><span data-t="f3b">Cloud Practitioner · Data Engineer</span></p></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6"/></svg><p><b data-t="f4a">B.Sc. Data Science</b><span data-t="f4b">University of Jordan · 2026</span></p></div>
 </section>
 
 <section id="work" class="band"><div class="wrap">
@@ -376,11 +387,11 @@ const CONTACT = [
 /* ================================== */
 
 const T = {
- ar:{name:'مجاهد العبد',navWork:'أعمالي',avail:'متاح لفرص جديدة',nowRoleL:'حالياً',nowRole:'مهندس حلول ذكاء اصطناعي ومدرّب وكلاء ذكيين',nowProjL:'آخر مشروع',nowProj:'StudySync: مساحة دراسة بالذكاء الاصطناعي',nowBaseL:'المقر',navExp:'الخبرات',expT:'الخبرات',expL:'بناء واختبار وتعليم، وغالباً في الوقت نفسه.',city:'عمّان، الأردن',data:'بيانات',navSkills:'المهارات',navMentor:'التدريب',navContact:'تواصل',hi:'مرحباً، أنا',
+ ar:{name:'مجاهد العبد',navWork:'أعمالي',first:'مجاهد',last:'العبد',avail:'متاح لفرص جديدة',nowRoleL:'حالياً',nowRole:'مهندس حلول ذكاء اصطناعي ومدرّب وكلاء ذكيين',nowProjL:'آخر مشروع',nowProj:'StudySync: مساحة دراسة بالذكاء الاصطناعي',nowBaseL:'المقر',navExp:'الخبرات',expT:'الخبرات',expL:'بناء واختبار وتعليم، وغالباً في الوقت نفسه.',city:'عمّان، الأردن',data:'بيانات',navSkills:'المهارات',navMentor:'التدريب',navContact:'تواصل',hi:'مرحباً، أنا',
   role:'مهندس برمجيات وحلول ذكاء اصطناعي · تطوير متكامل · جودة',
   intro:'أبني تطبيقات ويب ووكلاء مدعومين بالذكاء الاصطناعي، بـ Next.js وReact في الواجهة وFastAPI وSupabase والنماذج اللغوية في الخلفية، وأختبرها جيداً قبل إطلاقها. أكثر من سنتين من العمل الحر في التطوير المتكامل، وعمل في الذكاء الاصطناعي والجودة لدى Augentis AI، وأدرّب الفرق على الوكلاء الذكيين وCopilot Studio.',
   ctaWork:'شاهد أعمالي',ctaContact:'تواصل معي',
-  f1a:'أكثر من سنتين عمل حر',f1b:'منصات متكاملة سُلّمت للعملاء',f2a:'Augentis AI',f2b:'حلول ذكاء اصطناعي وجودة وتدريب',f3a:'شهادتان من AWS',f3b:'Cloud Practitioner · Data Engineer',f4a:'بكالوريوس علم البيانات',f4b:'الجامعة الأردنية، تموز 2026',
+  f1a:'أكثر من سنتين',f1b:'خبرة في التطوير المتكامل',f2a:'Augentis AI',f2b:'حلول ذكاء اصطناعي وتدريب',f3a:'شهادتان من AWS',f3b:'Cloud Practitioner · Data Engineer',f4a:'بكالوريوس علم البيانات',f4b:'الجامعة الأردنية · 2026',
   workT:'أبرز أعمالي',workL:'ثلاثة مشاريع صممتها وبنيتها وأطلقتها بالكامل: منتجان بالذكاء الاصطناعي يعملان الآن، وبحث التخرّج.',moreT:'مشاريع أخرى',
   skillsT:'الأدوات التي أعمل بها',skillsL:'الأدوات التي أستخدمها، مرتبة حسب الغرض.',
   mentT:'التدريب والتوجيه',mentL:'بصفتي مدرّب وكلاء الذكاء الاصطناعي في Augentis AI، أصمم حلولاً وأقدّم تدريباً عملياً على الوكلاء وهندسة الأوامر وتدفقات الأتمتة وMicrosoft Copilot Studio، ثم أوجّه المتدربين خلال البناء والاختبار وتصحيح الأخطاء حتى تسليم مشاريعهم النهائية.',
@@ -453,6 +464,9 @@ document.getElementById('cases').addEventListener('click',e=>{
 });
 document.getElementById('lbx').addEventListener('click',()=>lb.close());
 lb.addEventListener('click',e=>{ if(e.target===lb) lb.close() });
+const navLinks=[...document.querySelectorAll('.links a')];
+if('IntersectionObserver' in window){const spy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){navLinks.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}})},{rootMargin:'-45% 0px -50% 0px'});
+['work','experience','skills','mentoring','contact'].forEach(id=>{const s=document.getElementById(id);if(s)spy.observe(s)});}
 document.getElementById('yr').textContent = new Date().getFullYear();
 apply();
 }
