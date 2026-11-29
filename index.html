@@ -38,6 +38,8 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);fl
 .lang{border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 15px var(--f);min-height:44px;padding:0 16px;border-radius:10px;cursor:pointer}
 .lang:hover{border-color:var(--acc)}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.cv{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #3a4558;text-decoration:none;font-weight:600;font-size:15px}
+.cv svg{width:17px;height:17px}.cv:hover{border-color:var(--acc);color:#fff;background:rgba(59,130,246,.1)}
 
 /* hero */
 .hero{padding-top:clamp(24px,4vw,56px)!important;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(40px,7vw,96px)}
@@ -188,7 +190,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 footer .wrap{padding:22px max(5vw,16px);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 @media(max-width:900px){.hero,.mentor{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-inline-end:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
-@media(max-width:600px){.lang{margin-inline-start:auto}.links{order:3;width:100%;margin:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:2px}.links::-webkit-scrollbar{display:none}.links a{flex:none;padding:8px 10px}nav .wrap{gap:8px 12px}}
+@media(max-width:600px){.cv{margin-inline-start:auto;width:44px;padding:0;justify-content:center}.cv span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.links{order:3;width:100%;margin:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:2px}.links::-webkit-scrollbar{display:none}.links a{flex:none;padding:8px 10px}nav .wrap{gap:8px 12px}}
 </style>
 </head>
 <body>
@@ -201,6 +203,7 @@ footer .wrap{padding:22px max(5vw,16px);display:flex;justify-content:space-betwe
     <a href="#mentoring" data-t="navMentor">Mentoring</a>
     <a href="#contact" data-t="navContact">Contact</a>
   </div>
+  <a class="cv" href="Mujahed_Alabed_CV.pdf" target="_blank" rel="noopener" title="Resume (PDF)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-t="resume">Resume</span></a>
   <button class="lang" id="lang" type="button" aria-label="Switch language">العربية</button>
 </div></nav>
 
@@ -387,7 +390,7 @@ const CONTACT = [
 /* ================================== */
 
 const T = {
- ar:{name:'مجاهد العبد',navWork:'أعمالي',first:'مجاهد',last:'العبد',avail:'متاح لفرص جديدة',nowRoleL:'حالياً',nowRole:'مهندس حلول ذكاء اصطناعي ومدرّب وكلاء ذكيين',nowProjL:'آخر مشروع',nowProj:'StudySync: مساحة دراسة بالذكاء الاصطناعي',nowBaseL:'المقر',navExp:'الخبرات',expT:'الخبرات',expL:'بناء واختبار وتعليم، وغالباً في الوقت نفسه.',city:'عمّان، الأردن',data:'بيانات',navSkills:'المهارات',navMentor:'التدريب',navContact:'تواصل',hi:'مرحباً، أنا',
+ ar:{name:'مجاهد العبد',navWork:'أعمالي',resume:'السيرة الذاتية',first:'مجاهد',last:'العبد',avail:'متاح لفرص جديدة',nowRoleL:'حالياً',nowRole:'مهندس حلول ذكاء اصطناعي ومدرّب وكلاء ذكيين',nowProjL:'آخر مشروع',nowProj:'StudySync: مساحة دراسة بالذكاء الاصطناعي',nowBaseL:'المقر',navExp:'الخبرات',expT:'الخبرات',expL:'بناء واختبار وتعليم، وغالباً في الوقت نفسه.',city:'عمّان، الأردن',data:'بيانات',navSkills:'المهارات',navMentor:'التدريب',navContact:'تواصل',hi:'مرحباً، أنا',
   role:'مهندس برمجيات وحلول ذكاء اصطناعي · تطوير متكامل · جودة',
   intro:'أبني تطبيقات ويب ووكلاء مدعومين بالذكاء الاصطناعي، بـ Next.js وReact في الواجهة وFastAPI وSupabase والنماذج اللغوية في الخلفية، وأختبرها جيداً قبل إطلاقها. أكثر من سنتين من العمل الحر في التطوير المتكامل، وعمل في الذكاء الاصطناعي والجودة لدى Augentis AI، وأدرّب الفرق على الوكلاء الذكيين وCopilot Studio.',
   ctaWork:'شاهد أعمالي',ctaContact:'تواصل معي',
